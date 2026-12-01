@@ -73,7 +73,8 @@ $propsAnalisis = Join-Path $Salida 'analisis.props'
     <ErrorLog>$dirSarif\`$(MSBuildProjectName).sarif,version=2.1</ErrorLog>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="SonarAnalyzer.CSharp" Version="$SonarVersion" PrivateAssets="all" />
+    <PackageReference Include="SonarAnalyzer.CSharp" Version="$SonarVersion" PrivateAssets="all" Condition="'`$(ManagePackageVersionsCentrally)' != 'true'" />
+    <PackageReference Include="SonarAnalyzer.CSharp" VersionOverride="$SonarVersion" PrivateAssets="all" Condition="'`$(ManagePackageVersionsCentrally)' == 'true'" />
   </ItemGroup>
 </Project>
 "@ | Set-Content -Path $propsAnalisis -Encoding UTF8
