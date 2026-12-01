@@ -190,7 +190,7 @@ $a = Contar-Trx 'pruebas_AT01-AT15'; $b = Contar-Trx 'pruebas_AT16'; $prep = Con
 $aprobadas = $a.ok + $b.ok
 [xml]$cx = Get-Content -Raw -Path $covFinal -Encoding UTF8
 # Cobertura de todos los ensamblados de la aplicación (prefijo del proyecto, p. ej. TareasV2.*), excluidas las pruebas.
-$prefijo = (($Proyecto -replace '.*\', '') -split '\.')[0]
+$prefijo = ((Split-Path -Leaf $Proyecto) -split '\.')[0]
 $paquetes = @($cx.coverage.packages.package | Where-Object { $_.name -like "$prefijo*" -and $_.name -notmatch 'Test' })
 $lv = 0; $lc = 0; $bv = 0; $bc = 0
 foreach ($pq in $paquetes) {
