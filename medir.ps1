@@ -62,28 +62,33 @@ Exportar $CopiaEjecucion
 
 # ---------- 2. Analizador estático ----------
 Anotar 'Analizador: compilando con SonarAnalyzer.CSharp y analizadores .NET (Recommended)'
+# El archivo se inyecta con CustomBeforeMicrosoftCommonProps para no pisar el Directory.Build.props de la versión.
+# AnalysisMode y TreatWarningsAsErrors van como propiedades globales para que el proyecto no pueda cambiarlas.
+$dirSarif = Join-Path $Salida 'sarif'
+New-Item -ItemType Directory -Force -Path $dirSarif | Out-Null
+$propsAnalisis = Join-Path $Salida 'analisis.props'
 @"
 <Project>
   <PropertyGroup>
-    <AnalysisMode>Recommended</AnalysisMode>
-    <EnforceCodeStyleInBuild>false</EnforceCodeStyleInBuild>
-    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <ErrorLog>$dirSarif\`$(MSBuildProjectName).sarif,version=2.1</ErrorLog>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="SonarAnalyzer.CSharp" Version="$SonarVersion" PrivateAssets="all" />
   </ItemGroup>
 </Project>
-"@ | Set-Content -Path (Join-Path $CopiaAnalisis 'Directory.Build.props') -Encoding UTF8
-$sarif = Join-Path $Salida 'analisis.sarif'
-dotnet build (Join-Path $CopiaAnalisis $Proyecto) --no-incremental "-p:ErrorLog=$sarif%2Cversion=2.1" *> (Join-Path $Salida 'analisis_build.txt')
+"@ | Set-Content -Path $propsAnalisis -Encoding UTF8
+dotnet build (Join-Path $CopiaAnalisis $Proyecto) --no-incremental "-p:CustomBeforeMicrosoftCommonProps=$propsAnalisis" `
+    -p:AnalysisMode=Recommended -p:TreatWarningsAsErrors=false -p:EnforceCodeStyleInBuild=false *> (Join-Path $Salida 'analisis_build.txt')
+if ($LASTEXITCODE -ne 0) { throw 'La compilación para el análisis falló; ver analisis_build.txt' }
 
-$doc = Get-Content -Raw -Path $sarif -Encoding UTF8 | ConvertFrom-Json
-$filas = @(); $vistos = @{}
+$filas = @(); $vistos = @{}; $suprimidos = 0
+foreach ($sarif in Get-ChildItem -Path $dirSarif -Filter *.sarif) {
+$doc = Get-Content -Raw -Path $sarif.FullName -Encoding UTF8 | ConvertFrom-Json
 foreach ($run in $doc.runs) {
     $reglas = @{}
     foreach ($r in $run.tool.driver.rules) { $reglas[$r.id] = $r }
     foreach ($res in $run.results) {
-        if ($res.suppressions) { continue }
+        if ($res.suppressions) { $suprimidos++; continue }
         $ubic = ''
         if ($res.locations) {
             $pl = $res.locations[0].physicalLocation
@@ -104,6 +109,7 @@ foreach ($run in $doc.runs) {
         $msg = $res.message.text
         $filas += [pscustomobject]@{ Severidad = $sev; Regla = $res.ruleId; Categoria = $cat; Ubicacion = $ubic; Mensaje = $msg }
     }
+}
 }
 $filas | Sort-Object Severidad, Regla | Export-Csv -Path (Join-Path $Salida 'analisis_hallazgos.csv') -NoTypeInformation -Encoding UTF8
 $alta = @($filas | Where-Object Severidad -eq 'Alta').Count
@@ -182,10 +188,19 @@ function Contar-Trx([string]$nombre) {
 $a = Contar-Trx 'pruebas_AT01-AT15'; $b = Contar-Trx 'pruebas_AT16'; $prep = Contar-Trx 'preparacion_AT16'
 $aprobadas = $a.ok + $b.ok
 [xml]$cx = Get-Content -Raw -Path $covFinal -Encoding UTF8
-$ensamblado = ($Proyecto -replace '.*\\', '' -replace '\.csproj$', '')
-$paquete = $cx.coverage.packages.package | Where-Object name -eq $ensamblado
-if ($paquete) { $lineas = [math]::Round([double]$paquete.'line-rate' * 100, 1); $ramas = [math]::Round([double]$paquete.'branch-rate' * 100, 1) }
-else { $lineas = 'n/d'; $ramas = 'n/d' }
+# Cobertura de todos los ensamblados de la aplicación (prefijo del proyecto, p. ej. TareasV2.*), excluidas las pruebas.
+$prefijo = (($Proyecto -replace '.*\', '') -split '\.')[0]
+$paquetes = @($cx.coverage.packages.package | Where-Object { $_.name -like "$prefijo*" -and $_.name -notmatch 'Test' })
+$lv = 0; $lc = 0; $bv = 0; $bc = 0
+foreach ($pq in $paquetes) {
+    foreach ($ln in $pq.SelectNodes('.//class/lines/line')) {
+        $lv++; if ([int]$ln.hits -gt 0) { $lc++ }
+        if ($ln.'condition-coverage' -match '\((\d+)/(\d+)\)') { $bc += [int]$Matches[1]; $bv += [int]$Matches[2] }
+    }
+}
+$ensamblado = ($paquetes | ForEach-Object name) -join ', '
+if ($lv) { $lineas = [math]::Round(100.0 * $lc / $lv, 1) } else { $lineas = 'n/d' }
+if ($bv) { $ramas = [math]::Round(100.0 * $bc / $bv, 1) } else { $ramas = 'n/d' }
 
 $fallidas = @($a.fallidas + $b.fallidas) | Where-Object { $_ }
 $resumen = @"
@@ -198,9 +213,10 @@ $resumen = @"
 | Métrica | Valor |
 |---|---|
 | Pruebas de aceptación aprobadas | $aprobadas / 16 |
-| Cobertura de líneas (ensamblado $ensamblado) | $lineas % |
+| Cobertura de líneas ($ensamblado) | $lineas % ($lc de $lv) |
 | Cobertura de ramas | $ramas % |
 | Hallazgos del analizador (altos / medios / bajos) | $alta / $media / $baja |
+| Hallazgos suprimidos en el código (no contados) | $suprimidos |
 
 Preparación de AT16 (no cuenta): $($prep.ok)/$($prep.total) aprobada.
 

@@ -52,10 +52,10 @@ Requisitos: SDK de .NET 10, MySQL 8 local y la herramienta `dotnet-coverage` (`d
 El script:
 
 1. Exporta el último commit de la versión a carpetas temporales, sin modificar su repositorio.
-2. Agrega temporalmente SonarAnalyzer.CSharp 10.37.0.15768 y los analizadores de .NET en modo `Recommended`, compila y clasifica los hallazgos.
+2. Agrega temporalmente SonarAnalyzer.CSharp 10.37.0.15768 (inyectado con `CustomBeforeMicrosoftCommonProps`, sin modificar los archivos de la versión) y fija como propiedades globales `AnalysisMode=Recommended` y `TreatWarningsAsErrors=false`. Compila el proyecto de la API y sus dependencias (no los proyectos de pruebas) y clasifica los hallazgos. Los hallazgos suprimidos en el código se reportan aparte.
 3. Vacía la base de datos de la versión.
 4. Inicia la API bajo `dotnet-coverage` con `ASPNETCORE_ENVIRONMENT=Development` y ejecuta AT01 a AT15 y la preparación de AT16. Después reinicia la API, ejecuta AT16 y combina la cobertura de ambas ejecuciones.
-5. Guarda las salidas y un `resumen.md` en `resultados/<versión>_<fecha>/`.
+5. Calcula la cobertura de líneas y ramas sobre todos los ensamblados de la aplicación (excluidas las pruebas) y guarda las salidas y un `resumen.md` en `resultados/<versión>_<fecha>/`.
 
 ### Correspondencia de severidades
 
