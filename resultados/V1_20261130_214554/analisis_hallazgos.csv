@@ -1,0 +1,4 @@
+﻿"Severidad","Regla","Categoria","Ubicacion","Mensaje"
+"Baja","CA1305","Globalization","Servicios/ServicioTokens.cs:31","The behavior of 'int.ToString()' could vary based on the current user's locale settings. Replace this call in 'ServicioTokens.Emitir(Usuario)' with a call to 'int.ToString(IFormatProvider)'."
+"Baja","CA1305","Globalization","Controladores/TareasController.cs:16","The behavior of 'int.Parse(string)' could vary based on the current user's locale settings. Replace this call in 'TareasController.UsuarioId.get' with a call to 'int.Parse(string, IFormatProvider)'."
+"Media","S6966","Major Code Smell","TareasV1.Api/Program.cs:74","Await RunAsync instead."

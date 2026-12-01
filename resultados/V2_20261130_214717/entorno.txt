@@ -1,0 +1,8 @@
+﻿Version: V2
+Repositorio: https://github.com/enrykez/tareas-v2-disciplina.git
+Commit: 146960843e1bb1d89fee191e5f4bd51a69eb136e
+Fecha: 2026-11-30T21:47:17
+SDK .NET: 10.0.403
+SonarAnalyzer.CSharp: 10.37.0.15768
+dotnet-coverage: 18.12.0+e67518936dc54d459b37375c5eef5dc89f05d535
+SO: Microsoft Windows NT 10.0.26200.0

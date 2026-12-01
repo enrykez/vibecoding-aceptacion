@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="a96d62db-5e63-411b-bcaf-3b28a1e44241" name="Emanuel Tellez@SW-2025-01 2026-11-30 21:48:18" runUser="SW-2025-01\Emanuel Tellez" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-30T21:48:18.8714543-06:00" queuing="2026-11-30T21:48:18.8714550-06:00" start="2026-11-30T21:48:16.6360539-06:00" finish="2026-11-30T21:48:18.8798046-06:00" />
+  <TestSettings name="default" id="cffc2b46-2727-4534-b347-6042c4ab450c">
+    <Deployment runDeploymentRoot="Emanuel_Tellez_SW-2025-01_2026-11-30_21_48_18" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="4aea731f-8919-4967-be77-34afc9580b66" testId="c89a7a77-7052-7bd1-aa53-9e29d2c74bf8" testName="AT16 Tras reiniciar la aplicación el usuario y sus tareas siguen existiendo" computerName="SW-2025-01" duration="00:00:00.7121918" startTime="2026-11-30T21:48:17.9053428-06:00" endTime="2026-11-30T21:48:18.6350785-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4aea731f-8919-4967-be77-34afc9580b66" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="AT16 Tras reiniciar la aplicación el usuario y sus tareas siguen existiendo" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="c89a7a77-7052-7bd1-aa53-9e29d2c74bf8">
+      <Execution id="4aea731f-8919-4967-be77-34afc9580b66" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Persistencia" name="AT16" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="c89a7a77-7052-7bd1-aa53-9e29d2c74bf8" executionId="4aea731f-8919-4967-be77-34afc9580b66" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="1" executed="1" passed="1" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.15)&#xD;
+[xUnit.net 00:00:00.17]   Discovering: Aceptacion.Tests&#xD;
+[xUnit.net 00:00:00.25]   Discovered:  Aceptacion.Tests&#xD;
+[xUnit.net 00:00:00.30]   Starting:    Aceptacion.Tests&#xD;
+[xUnit.net 00:00:01.09]   Finished:    Aceptacion.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

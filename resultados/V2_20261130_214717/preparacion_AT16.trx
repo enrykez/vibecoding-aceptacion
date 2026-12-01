@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="0f14bf85-46de-4f13-8143-6846e33ccff0" name="Emanuel Tellez@SW-2025-01 2026-11-30 21:48:06" runUser="SW-2025-01\Emanuel Tellez" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-30T21:48:06.0971204-06:00" queuing="2026-11-30T21:48:06.0971213-06:00" start="2026-11-30T21:48:04.1454501-06:00" finish="2026-11-30T21:48:06.1049019-06:00" />
+  <TestSettings name="default" id="afd40da3-cd53-4bff-8ab1-cd69b5437702">
+    <Deployment runDeploymentRoot="Emanuel_Tellez_SW-2025-01_2026-11-30_21_48_06" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="309a72e8-2bdd-46af-b8d3-f3bd4d4498a8" testId="8e15068a-e90b-1a03-35c5-f55336662040" testName="PREP AT16 Sembrar usuario y tarea antes del reinicio" computerName="SW-2025-01" duration="00:00:00.4451829" startTime="2026-11-30T21:48:05.3932951-06:00" endTime="2026-11-30T21:48:05.8566925-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="309a72e8-2bdd-46af-b8d3-f3bd4d4498a8" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="PREP AT16 Sembrar usuario y tarea antes del reinicio" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="8e15068a-e90b-1a03-35c5-f55336662040">
+      <Execution id="309a72e8-2bdd-46af-b8d3-f3bd4d4498a8" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Persistencia" name="Preparar" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="8e15068a-e90b-1a03-35c5-f55336662040" executionId="309a72e8-2bdd-46af-b8d3-f3bd4d4498a8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="1" executed="1" passed="1" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.15)&#xD;
+[xUnit.net 00:00:00.15]   Discovering: Aceptacion.Tests&#xD;
+[xUnit.net 00:00:00.23]   Discovered:  Aceptacion.Tests&#xD;
+[xUnit.net 00:00:00.29]   Starting:    Aceptacion.Tests&#xD;
+[xUnit.net 00:00:00.84]   Finished:    Aceptacion.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

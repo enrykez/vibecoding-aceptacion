@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="6aad95d5-f846-4b39-b8aa-a1df8452c834" name="Emanuel Tellez@SW-2025-01 2026-11-30 21:47:59" runUser="SW-2025-01\Emanuel Tellez" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-30T21:47:59.1819069-06:00" queuing="2026-11-30T21:47:59.1819079-06:00" start="2026-11-30T21:47:56.8449301-06:00" finish="2026-11-30T21:48:01.6870350-06:00" />
+  <TestSettings name="default" id="0e438fcc-780f-423e-81fb-ed3be3c91bf4">
+    <Deployment runDeploymentRoot="Emanuel_Tellez_SW-2025-01_2026-11-30_21_47_59" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="9765a0db-2ab0-4ef5-b16f-a1227e1f86e4" testId="8ef19a03-df4a-d240-f3bb-d9a1bc7bd8b5" testName="AT04 La contraseña no se guarda en claro en la base de datos" computerName="SW-2025-01" duration="00:00:00.8384081" startTime="2026-11-30T21:47:57.8190696-06:00" endTime="2026-11-30T21:47:58.6636630-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9765a0db-2ab0-4ef5-b16f-a1227e1f86e4" />
+    <UnitTestResult executionId="19a13882-8e5c-4a78-aa5e-2afaf5e836f1" testId="08e5f3d0-58d2-47d1-0b93-e06ed4d86215" testName="AT09 Crear tarea con título vacío o de más de 200 caracteres devuelve 400" computerName="SW-2025-01" duration="00:00:00.3046705" startTime="2026-11-30T21:47:59.6559637-06:00" endTime="2026-11-30T21:47:59.9611951-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="19a13882-8e5c-4a78-aa5e-2afaf5e836f1" />
+    <UnitTestResult executionId="26706307-7d13-48f6-98e5-8d1a2360d570" testId="c3c65897-44c7-71a4-004d-a64b5a099d12" testName="AT15 Un usuario no puede completar la tarea de otro (404)" computerName="SW-2025-01" duration="00:00:00.6081677" startTime="2026-11-30T21:48:00.2680803-06:00" endTime="2026-11-30T21:48:00.8736133-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="26706307-7d13-48f6-98e5-8d1a2360d570" />
+    <UnitTestResult executionId="458be56a-7965-4c13-9ec9-5cc1d9089cc1" testId="84d05064-cb4f-de31-0f14-36814b89c771" testName="AT07 Crear tarea autenticado devuelve 201 con completed false y createdAt" computerName="SW-2025-01" duration="00:00:00.2812385" startTime="2026-11-30T21:47:59.0524437-06:00" endTime="2026-11-30T21:47:59.2811590-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="458be56a-7965-4c13-9ec9-5cc1d9089cc1" />
+    <UnitTestResult executionId="8224e6d4-f1bf-4673-8201-791868f25b76" testId="494a7bd8-b559-cbc8-f241-a7415a80c47b" testName="AT02 Registro con usuario existente devuelve 409" computerName="SW-2025-01" duration="00:00:00.2405577" startTime="2026-11-30T21:47:58.8776655-06:00" endTime="2026-11-30T21:47:59.1184370-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8224e6d4-f1bf-4673-8201-791868f25b76" />
+    <UnitTestResult executionId="616a93b4-ae54-47cf-9d1d-ca8411f476f9" testId="00e7d506-0747-5484-86a5-b2d90bbe7c4c" testName="AT06 Inicio de sesión con contraseña incorrecta o usuario inexistente devuelve 401" computerName="SW-2025-01" duration="00:00:00.2123503" startTime="2026-11-30T21:47:58.6650347-06:00" endTime="2026-11-30T21:47:58.8769202-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="616a93b4-ae54-47cf-9d1d-ca8411f476f9" />
+    <UnitTestResult executionId="801192b2-6ae8-4a97-92b3-4ebef97a849b" testId="d9f3f172-cfc7-5d34-b01b-58aff33d7170" testName="AT05 Inicio de sesión correcto devuelve 200 con token" computerName="SW-2025-01" duration="00:00:00.3071153" startTime="2026-11-30T21:47:59.2949474-06:00" endTime="2026-11-30T21:47:59.6027089-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="801192b2-6ae8-4a97-92b3-4ebef97a849b" />
+    <UnitTestResult executionId="f8fa7782-d230-4bf6-98be-ae493d5593cf" testId="70fcb0cf-c213-d624-c30c-a784ae50df73" testName="AT01 Registro con datos válidos devuelve 201 con id y username, sin contraseña" computerName="SW-2025-01" duration="00:00:00.1678564" startTime="2026-11-30T21:47:59.1189905-06:00" endTime="2026-11-30T21:47:59.2870866-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f8fa7782-d230-4bf6-98be-ae493d5593cf" />
+    <UnitTestResult executionId="0ed3296e-ce8e-4094-8e01-5c7ead926072" testId="d818f423-cc2b-f40c-253c-155fe883d76c" testName="AT11 Un usuario no ve las tareas de otro" computerName="SW-2025-01" duration="00:00:00.6264094" startTime="2026-11-30T21:48:00.8742802-06:00" endTime="2026-11-30T21:48:01.5013140-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0ed3296e-ce8e-4094-8e01-5c7ead926072" />
+    <UnitTestResult executionId="adba1b3b-747a-4578-b908-cf561b039595" testId="2b1af83c-5e75-8ddf-a4cc-5b86c04bda17" testName="AT12 Listar sin token o con token alterado devuelve 401" computerName="SW-2025-01" duration="00:00:00.3021827" startTime="2026-11-30T21:47:59.9619970-06:00" endTime="2026-11-30T21:48:00.2643410-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="adba1b3b-747a-4578-b908-cf561b039595" />
+    <UnitTestResult executionId="e9bf1e21-f34e-40ce-845e-b5611af4ce5a" testId="4ac3b857-421b-4805-c3b5-3a141c40e596" testName="AT03 Registro con contraseña corta o usuario vacío devuelve 400" computerName="SW-2025-01" duration="00:00:00.0062476" startTime="2026-11-30T21:47:59.2877127-06:00" endTime="2026-11-30T21:47:59.2943761-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e9bf1e21-f34e-40ce-845e-b5611af4ce5a" />
+    <UnitTestResult executionId="884454eb-82fc-45f4-9782-894128ae4704" testId="7d503e80-cfa1-0784-e4ec-94ba8b453044" testName="AT13 Completar tarea propia devuelve 200 y persiste en el listado" computerName="SW-2025-01" duration="00:00:00.7198930" startTime="2026-11-30T21:47:58.0336588-06:00" endTime="2026-11-30T21:47:58.7340863-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="884454eb-82fc-45f4-9782-894128ae4704" />
+    <UnitTestResult executionId="281fd539-2dab-43fc-a26c-17d1256a67a0" testId="6f46e35a-0604-91a4-858b-cfb563b8c099" testName="AT14 Completar tarea inexistente devuelve 404" computerName="SW-2025-01" duration="00:00:00.2639481" startTime="2026-11-30T21:47:58.7348535-06:00" endTime="2026-11-30T21:47:58.9988246-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="281fd539-2dab-43fc-a26c-17d1256a67a0" />
+    <UnitTestResult executionId="f1870c4c-2502-4722-8332-bb29b0052ad8" testId="7cbb2621-8b91-1403-c90f-09beee9d3034" testName="AT08 Crear tarea sin token devuelve 401" computerName="SW-2025-01" duration="00:00:00.1708362" startTime="2026-11-30T21:47:57.8212418-06:00" endTime="2026-11-30T21:47:58.0082845-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f1870c4c-2502-4722-8332-bb29b0052ad8" />
+    <UnitTestResult executionId="19b2df11-019c-4ca7-89b4-8bba3777117b" testId="9a7ed182-4186-13bf-19c0-0acd7b0e02b7" testName="AT10 Listar devuelve exactamente las tareas del usuario" computerName="SW-2025-01" duration="00:00:00.3730714" startTime="2026-11-30T21:47:59.2818195-06:00" endTime="2026-11-30T21:47:59.6552714-06:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="19b2df11-019c-4ca7-89b4-8bba3777117b" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="AT04 La contraseña no se guarda en claro en la base de datos" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="8ef19a03-df4a-d240-f3bb-d9a1bc7bd8b5">
+      <Execution id="9765a0db-2ab0-4ef5-b16f-a1227e1f86e4" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Autenticacion" name="AT04" />
+    </UnitTest>
+    <UnitTest name="AT13 Completar tarea propia devuelve 200 y persiste en el listado" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="7d503e80-cfa1-0784-e4ec-94ba8b453044">
+      <Execution id="884454eb-82fc-45f4-9782-894128ae4704" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Tareas" name="AT13" />
+    </UnitTest>
+    <UnitTest name="AT14 Completar tarea inexistente devuelve 404" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="6f46e35a-0604-91a4-858b-cfb563b8c099">
+      <Execution id="281fd539-2dab-43fc-a26c-17d1256a67a0" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Tareas" name="AT14" />
+    </UnitTest>
+    <UnitTest name="AT06 Inicio de sesión con contraseña incorrecta o usuario inexistente devuelve 401" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="00e7d506-0747-5484-86a5-b2d90bbe7c4c">
+      <Execution id="616a93b4-ae54-47cf-9d1d-ca8411f476f9" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Autenticacion" name="AT06" />
+    </UnitTest>
+    <UnitTest name="AT12 Listar sin token o con token alterado devuelve 401" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="2b1af83c-5e75-8ddf-a4cc-5b86c04bda17">
+      <Execution id="adba1b3b-747a-4578-b908-cf561b039595" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Tareas" name="AT12" />
+    </UnitTest>
+    <UnitTest name="AT08 Crear tarea sin token devuelve 401" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="7cbb2621-8b91-1403-c90f-09beee9d3034">
+      <Execution id="f1870c4c-2502-4722-8332-bb29b0052ad8" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Tareas" name="AT08" />
+    </UnitTest>
+    <UnitTest name="AT05 Inicio de sesión correcto devuelve 200 con token" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="d9f3f172-cfc7-5d34-b01b-58aff33d7170">
+      <Execution id="801192b2-6ae8-4a97-92b3-4ebef97a849b" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Autenticacion" name="AT05" />
+    </UnitTest>
+    <UnitTest name="AT01 Registro con datos válidos devuelve 201 con id y username, sin contraseña" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="70fcb0cf-c213-d624-c30c-a784ae50df73">
+      <Execution id="f8fa7782-d230-4bf6-98be-ae493d5593cf" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Autenticacion" name="AT01" />
+    </UnitTest>
+    <UnitTest name="AT03 Registro con contraseña corta o usuario vacío devuelve 400" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="4ac3b857-421b-4805-c3b5-3a141c40e596">
+      <Execution id="e9bf1e21-f34e-40ce-845e-b5611af4ce5a" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Autenticacion" name="AT03" />
+    </UnitTest>
+    <UnitTest name="AT09 Crear tarea con título vacío o de más de 200 caracteres devuelve 400" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="08e5f3d0-58d2-47d1-0b93-e06ed4d86215">
+      <Execution id="19a13882-8e5c-4a78-aa5e-2afaf5e836f1" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Tareas" name="AT09" />
+    </UnitTest>
+    <UnitTest name="AT10 Listar devuelve exactamente las tareas del usuario" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="9a7ed182-4186-13bf-19c0-0acd7b0e02b7">
+      <Execution id="19b2df11-019c-4ca7-89b4-8bba3777117b" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Tareas" name="AT10" />
+    </UnitTest>
+    <UnitTest name="AT02 Registro con usuario existente devuelve 409" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="494a7bd8-b559-cbc8-f241-a7415a80c47b">
+      <Execution id="8224e6d4-f1bf-4673-8201-791868f25b76" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Autenticacion" name="AT02" />
+    </UnitTest>
+    <UnitTest name="AT15 Un usuario no puede completar la tarea de otro (404)" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="c3c65897-44c7-71a4-004d-a64b5a099d12">
+      <Execution id="26706307-7d13-48f6-98e5-8d1a2360d570" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Tareas" name="AT15" />
+    </UnitTest>
+    <UnitTest name="AT11 Un usuario no ve las tareas de otro" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="d818f423-cc2b-f40c-253c-155fe883d76c">
+      <Execution id="0ed3296e-ce8e-4094-8e01-5c7ead926072" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Tareas" name="AT11" />
+    </UnitTest>
+    <UnitTest name="AT07 Crear tarea autenticado devuelve 201 con completed false y createdAt" storage="c:\enrykez\github.com\vibecoding-aceptacion\aceptacion.tests\bin\debug\net10.0\aceptacion.tests.dll" id="84d05064-cb4f-de31-0f14-36814b89c771">
+      <Execution id="458be56a-7965-4c13-9ec9-5cc1d9089cc1" />
+      <TestMethod codeBase="C:\enrykez\github.com\vibecoding-aceptacion\Aceptacion.Tests\bin\Debug\net10.0\Aceptacion.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Aceptacion.Tests.Tareas" name="AT07" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="8ef19a03-df4a-d240-f3bb-d9a1bc7bd8b5" executionId="9765a0db-2ab0-4ef5-b16f-a1227e1f86e4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="08e5f3d0-58d2-47d1-0b93-e06ed4d86215" executionId="19a13882-8e5c-4a78-aa5e-2afaf5e836f1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c3c65897-44c7-71a4-004d-a64b5a099d12" executionId="26706307-7d13-48f6-98e5-8d1a2360d570" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="84d05064-cb4f-de31-0f14-36814b89c771" executionId="458be56a-7965-4c13-9ec9-5cc1d9089cc1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="494a7bd8-b559-cbc8-f241-a7415a80c47b" executionId="8224e6d4-f1bf-4673-8201-791868f25b76" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="00e7d506-0747-5484-86a5-b2d90bbe7c4c" executionId="616a93b4-ae54-47cf-9d1d-ca8411f476f9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d9f3f172-cfc7-5d34-b01b-58aff33d7170" executionId="801192b2-6ae8-4a97-92b3-4ebef97a849b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="70fcb0cf-c213-d624-c30c-a784ae50df73" executionId="f8fa7782-d230-4bf6-98be-ae493d5593cf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d818f423-cc2b-f40c-253c-155fe883d76c" executionId="0ed3296e-ce8e-4094-8e01-5c7ead926072" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2b1af83c-5e75-8ddf-a4cc-5b86c04bda17" executionId="adba1b3b-747a-4578-b908-cf561b039595" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4ac3b857-421b-4805-c3b5-3a141c40e596" executionId="e9bf1e21-f34e-40ce-845e-b5611af4ce5a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d503e80-cfa1-0784-e4ec-94ba8b453044" executionId="884454eb-82fc-45f4-9782-894128ae4704" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6f46e35a-0604-91a4-858b-cfb563b8c099" executionId="281fd539-2dab-43fc-a26c-17d1256a67a0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7cbb2621-8b91-1403-c90f-09beee9d3034" executionId="f1870c4c-2502-4722-8332-bb29b0052ad8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9a7ed182-4186-13bf-19c0-0acd7b0e02b7" executionId="19b2df11-019c-4ca7-89b4-8bba3777117b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="15" executed="15" passed="15" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.15)&#xD;
+[xUnit.net 00:00:00.11]   Discovering: Aceptacion.Tests&#xD;
+[xUnit.net 00:00:00.18]   Discovered:  Aceptacion.Tests&#xD;
+[xUnit.net 00:00:00.21]   Starting:    Aceptacion.Tests&#xD;
+[xUnit.net 00:00:03.94]   Finished:    Aceptacion.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

@@ -1,0 +1,8 @@
+﻿Version: V1
+Repositorio: https://github.com/enrykez/tareas-v1-vibecoding.git
+Commit: d3e2c9c1b498b3013378cf689cedef5af65b032d
+Fecha: 2026-11-30T21:45:54
+SDK .NET: 10.0.403
+SonarAnalyzer.CSharp: 10.37.0.15768
+dotnet-coverage: 18.12.0+e67518936dc54d459b37375c5eef5dc89f05d535
+SO: Microsoft Windows NT 10.0.26200.0
